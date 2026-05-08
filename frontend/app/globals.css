@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui;
+}
+
+body {
+  background-color: var(--color-gray-50);
+  color: var(--color-slate-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@utility input-field {
+  width: 100%;
+  padding: 0.5rem;
+  border-width: 1px;
+  border-radius: 0.375rem;
+  transition-property: all;
+  outline: none;
+  &:focus {
+    --tw-ring-width: 2px;
+    --tw-ring-color: var(--color-blue-500);
+    border-color: transparent;
+  }
+}
+
+@utility btn-primary {
+  background-color: var(--color-blue-600);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition-color: 0.2s;
+  &:hover {
+    background-color: var(--color-blue-700);
+  }
+  &:disabled {
+    background-color: var(--color-gray-400);
+  }
+}
